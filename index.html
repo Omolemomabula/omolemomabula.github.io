@@ -9,13 +9,15 @@
     html { scroll-behavior: smooth; }
     body { background: #000; color: #fff; font-family: sans-serif; margin: 0; line-height: 1.6; }
     nav { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 20px; padding: 20px; }
-    nav a { color: #fff; text-decoration: none; }
-    nav a:hover { color: lightblue; }
+    nav a { color: lightblue; text-decoration: none; }
+    nav a:hover { color: #1e90ff; }
     #home { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; padding: 60px 20px; }
     #home img { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; }
-    h1 { font-family: 'Dancing Script', cursive; color: lightblue; font-size: 3rem; margin: 0; }
+    h1 { font-family: 'Dancing Script', cursive; font-weight: 700; color: #1e90ff; font-size: 4rem; line-height: 1.2; margin: 0; -webkit-text-stroke: 1px #1e90ff; }
     section { max-width: 800px; margin: auto; padding: 40px 20px; }
-    h2 { color: lightblue; }
+    h2 { color: #1e90ff; }
+    section a { color: #b366ff; }
+    .connect { font-family: 'Dancing Script', cursive; color: #1e90ff; font-size: 2rem; }
   </style>
 </head>
 <body>
@@ -54,8 +56,10 @@
   </section>
 
   <section id="contacts">
-    <h2>Contacts</h2>
-    <p>Email: your-email@example.com</p>
+    <h2 class="connect">Let’s connect to get working on your data</h2>
+    <p>Email: <a href="mailto:omolemomabula@outlook.com">omolemomabula@outlook.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/omolemo-mabula-83a6b4211" target="_blank" rel="noopener">Omolemo Mabula</a></p>
+    <p>GitHub: <a href="https://github.com/Omolemomabula" target="_blank" rel="noopener">Omolemomabula</a></p>
   </section>
 </body>
 </html>
