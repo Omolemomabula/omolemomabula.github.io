@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Omolemo Mabula | Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Sacramento&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
   <style>
     html { scroll-behavior: smooth; }
     body { background: #fff; color: #333; font-family: sans-serif; margin: 0; line-height: 1.6; }
 
     header { position: relative; display: flex; justify-content: center; padding: 25px 70px; }
-    #menu-btn { position: absolute; left: 20px; top: 45px; background: none; border: none; padding: 5px; cursor: pointer; }
+    #menu-btn { position: absolute; left: 20px; top: 45px; z-index: 1; background: none; border: none; padding: 5px; cursor: pointer; }
     #menu-btn span { display: block; width: 36px; height: 3px; background: #808080; margin: 7px 0; }
 
     nav { display: none; border-bottom: 1px solid #ddd; }
@@ -18,10 +18,8 @@
     nav a { display: block; padding: 10px 20px; color: #333; text-decoration: none; }
     nav a:hover { color: #9b59b6; }
 
-    h1 { margin: 0; text-align: center; line-height: 1; }
-    .first { display: block; font-family: Arial, sans-serif; font-weight: bold; color: #b57edc; font-size: 2rem; }
-    .last { display: block; position: relative; margin-top: -8px; font-family: 'Dancing Script', cursive; font-weight: 700; font-size: 3.8rem; line-height: 1.2; background: linear-gradient(90deg, #9b59b6 50%, #777 50%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-
+    h1 { margin: 0; width: 100%; max-width: 320px; }
+    .name { display: block; width: 100%; aspect-ratio: 828 / 400; object-fit: cover; object-position: 0 84%; mix-blend-mode: multiply; filter: brightness(1.04); }
 
     #home { text-align: center; padding: 30px 20px; }
     #home img { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; }
@@ -36,7 +34,7 @@
     <button id="menu-btn" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
-    <h1><span class="first">Omolemo</span><span class="last">Mabula</span></h1>
+    <h1><img class="name" src="IMG_9914.jpeg" alt="Omolemo Mabula"></h1>
   </header>
 
   <nav id="menu">
